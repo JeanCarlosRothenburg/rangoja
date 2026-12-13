@@ -1,0 +1,11 @@
+{
+    "name": "rangoja",
+    "private": true,
+    "scripts": {
+        "install:all": "npm i -C back && npm i -C front",
+        "dev": "concurrently -n back,front -c red,green \"npm -C back run start:dev\" \"npm -C front run dev\""
+    },
+    "devDependencies": {
+        "concurrently": "^10.1.0"
+    }
+}
