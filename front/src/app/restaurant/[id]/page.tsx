@@ -7,7 +7,7 @@ import { formatCurrency } from "@/lib/format-currency"
 type MenuItem = {
     id: string,
     name: string,
-    price: string
+    price: number
 }
 
 type RestaurantPageProps = {
